@@ -1,0 +1,42 @@
+export const data = [
+    {
+      question: "Which is the largest continent by area?",
+      option1: "North America",
+      option2: "Asia",
+      option3: "Europe",
+      option4: "Africa",
+      ans: 4,
+    },
+    {
+      question: "What is the capital of Canada?",
+      option1: "Toronto",
+      option2: "Vancouver",
+      option3: "Ottawa",
+      option4: "Montreal",
+      ans: 3,
+    },
+    {
+      question: "Who painted the Mona Lisa?",
+      option1: "Vincent van Gogh",
+      option2: "Leonardo da Vinci",
+      option3: "Pablo Picasso",
+      option4: "Michelangelo",
+      ans: 2,
+    },
+    {
+      question: " Who wrote the play “Romeo and Juliet”?",
+      option1: "William Shakespeare",
+      option2: "Alexander Pushkin",
+      option3: "Fyodor Dostoyevsky",
+      option4: "Victor Hugo",
+      ans: 1,
+    },
+    {
+      question: "Which month is the shortest on the calendar?",
+      option1: "January",
+      option2: "February",
+      option3: "March",
+      option4: "December",
+      ans: 2,
+    },
+  ];
